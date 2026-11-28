@@ -1,0 +1,38 @@
+# Beat the Baseline: Predicting Diabetes Progression
+
+Can ten measurements from a first visit predict a patient's diabetes progression a year later better than simple guessing? This is Project 4 ([Beat the baseline](https://evisp.github.io/ml-handbook/projects/beat-the-baseline/)), diabetes topic (regression).
+
+**Team:** Dion Dauti, Nigel Xherimeja, Shpëtim Shabanaj
+
+**Status:** in progress. The project setup is done; the analysis is not written yet.
+
+## Data
+
+`data/raw/diabetes.csv`: 442 patients, ten measurements and one target (`target`, disease progression one year later). It comes from scikit-learn and is saved **unscaled**, so that any scaling is learned from the training set only:
+
+```python
+from sklearn import datasets
+datasets.load_diabetes(as_frame=True, scaled=False).frame.to_csv("data/raw/diabetes.csv", index=False)
+```
+
+The file is committed, so the notebook runs offline.
+
+## Setup
+
+Requires **Python 3.12 or newer** (the pinned library versions need it). Run from the repository root:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Then open `notebook.ipynb` and select the `.venv` interpreter as its kernel. To run it from top to bottom without an editor:
+
+```bash
+jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
+```
+
+## Notebook sections
+
+Data → Split → Baseline → Model → Tune → Evaluate → Explain
