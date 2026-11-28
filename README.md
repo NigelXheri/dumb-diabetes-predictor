@@ -8,14 +8,9 @@ Can ten measurements from a first visit predict a patient's diabetes progression
 
 ## Data
 
-`data/raw/diabetes.csv`: 442 patients, ten measurements and one target (`target`, disease progression one year later). It comes from scikit-learn and is saved **unscaled**, so that any scaling is learned from the training set only:
+`data/raw/diabetes.csv`: 442 patients, ten measurements and one target (`target`, disease progression one year later). It comes from scikit-learn and is saved **unscaled**, so that any scaling is learned from the training set only.
 
-```python
-from sklearn import datasets
-datasets.load_diabetes(as_frame=True, scaled=False).frame.to_csv("data/raw/diabetes.csv", index=False)
-```
-
-The file is committed, so the notebook runs offline.
+The file is committed, so the notebook runs offline. The notebook loads the data only from this file and checks its SHA-256, so a changed file stops the run with an error. If the file is missing, the notebook recreates it from scikit-learn. Field meanings and provenance are in the notebook's **Data** section.
 
 ## Setup
 

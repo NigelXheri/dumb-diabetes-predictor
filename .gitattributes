@@ -1,0 +1,2 @@
+# Keep the cached data byte-for-byte identical on every OS (its SHA-256 is checked on load)
+data/raw/*.csv -text
