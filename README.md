@@ -4,7 +4,7 @@ Can ten measurements from a first visit predict a patient's diabetes progression
 
 **Team:** Dion Dauti, Nigel Xherimeja, Shpëtim Shabanaj
 
-**Status:** in progress. The project setup, data checks and train/test split are done; the modelling is not written yet.
+**Status:** in progress. The project setup, data checks, train/test split and exploratory analysis are done; the modelling is not written yet.
 
 ## Data
 
@@ -32,4 +32,4 @@ jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
 
 ## Notebook sections
 
-Data → Split → Baseline → Model → Tune → Evaluate → Explain
+Data → Split → Explore → Baseline → Model → Tune → Evaluate → Explain
