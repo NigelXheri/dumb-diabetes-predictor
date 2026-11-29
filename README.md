@@ -4,13 +4,15 @@ Can ten measurements from a first visit predict a patient's diabetes progression
 
 **Team:** Dion Dauti, Nigel Xherimeja, Shpëtim Shabanaj
 
-**Status:** in progress. The project setup is done; the analysis is not written yet.
+**Status:** in progress. The project setup, data checks and train/test split are done; the modelling is not written yet.
 
 ## Data
 
 `data/raw/diabetes.csv`: 442 patients, ten measurements and one target (`target`, disease progression one year later). It comes from scikit-learn and is saved **unscaled**, so that any scaling is learned from the training set only.
 
 The file is committed, so the notebook runs offline. The notebook loads the data only from this file and checks its SHA-256, so a changed file stops the run with an error. If the file is missing, the notebook recreates it from scikit-learn. Field meanings and provenance are in the notebook's **Data** section.
+
+The train/test split (353 / 89 rows) is fixed. `data/splits/test_idx.csv` lists the test rows, and the notebook stops if its split differs. **Do not use the test rows until Evaluate.**
 
 ## Setup
 
