@@ -4,7 +4,7 @@ Can ten measurements from a first visit predict a patient's diabetes progression
 
 **Team:** Dion Dauti, Nigel Xherimeja, Shpëtim Shabanaj
 
-**Status:** in progress. The project setup, data checks, train/test split, exploratory analysis and shared preprocessing are done; the baselines and models are not written yet.
+**Status:** in progress. The project setup, data checks, train/test split, exploratory analysis, shared preprocessing and baselines (cross-validation only) are done; the models are not written yet.
 
 ## Data
 
