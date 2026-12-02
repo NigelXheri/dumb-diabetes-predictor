@@ -4,7 +4,7 @@ Can ten measurements from a first visit predict a patient's diabetes progression
 
 **Team:** Dion Dauti, Nigel Xherimeja, Shpëtim Shabanaj
 
-**Status:** in progress. The project setup, data checks, train/test split, exploratory analysis, shared preprocessing and baselines (cross-validation only) are done; the models are not written yet.
+**Status:** final analysis and deliverables are complete. Ridge was selected before test evaluation using training-only CV and the correlated-feature tie-break. Its test MAE is 42.04 (95% bootstrap interval 35.77–48.71); the four-band BMI rule scores 55.09 (48.03–62.98), with overlapping marginal intervals. See `notebook.ipynb` and `poster.pdf`.
 
 ## Data
 
@@ -12,7 +12,9 @@ Can ten measurements from a first visit predict a patient's diabetes progression
 
 The file is committed, so the notebook runs offline. The notebook loads the data only from this file and checks its SHA-256, so a changed file stops the run with an error. If the file is missing, the notebook recreates it from scikit-learn. Field meanings and provenance are in the notebook's **Data** section.
 
-The train/test split (353 / 89 rows) is fixed. `data/splits/test_idx.csv` lists the test rows, and the notebook stops if its split differs. **Do not use the test rows until Evaluate.**
+The train/test split (353 / 89 rows) is fixed. `data/splits/test_idx.csv` lists the test rows, and the notebook stops if its split differs. Model decisions use training-only cross-validation. The test results are for final reporting only and must not be used to revise the model.
+
+The assignment also asks each team to write down expected baseline and model scores before training. Confirm that these estimates were submitted during class; do not make retrospective guesses.
 
 ## Setup
 
